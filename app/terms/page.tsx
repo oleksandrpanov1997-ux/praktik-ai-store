@@ -4,7 +4,17 @@ export default function TermsPage() {
       <h1 className="text-3xl font-semibold tracking-tight">
         Условия использования
       </h1>
-      <p className="mt-6 text-muted">[ТРЕБУЕТСЯ ТЕКСТ]</p>
+      <ul className="mt-6 list-disc space-y-3 pl-5 text-muted">
+        <li>
+          Покупая курс на Praktik.AI, вы получаете бессрочный личный доступ к
+          материалам и обновлениям.
+        </li>
+        <li>Перепродажа или публичная публикация материалов курса запрещены.</li>
+        <li>
+          Возврат средств возможен в течение 7 дней после покупки по запросу в
+          поддержку.
+        </li>
+      </ul>
     </div>
   );
 }
